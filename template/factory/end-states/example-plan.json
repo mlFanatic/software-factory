@@ -1,0 +1,34 @@
+{
+  "end_state_id": "example",
+  "tickets": [
+    {
+      "id": "T1",
+      "title": "Add health endpoint",
+      "depends_on": [],
+      "allowed_paths": [
+        "src/"
+      ],
+      "acceptance": [
+        "GET /health returns ok",
+        "tests pass"
+      ],
+      "risk": "low",
+      "phase": 1
+    },
+    {
+      "id": "T2",
+      "title": "Document health endpoint",
+      "depends_on": [
+        "T1"
+      ],
+      "allowed_paths": [
+        "README.md"
+      ],
+      "acceptance": [
+        "README documents /health"
+      ],
+      "risk": "low",
+      "phase": 2
+    }
+  ]
+}
