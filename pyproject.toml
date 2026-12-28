@@ -1,0 +1,10 @@
+[build-system]
+requires=["setuptools"]
+[project]
+name="software-factory"
+version="0.1.0"
+description="Lift-and-shift software factory: end state to verified merged tickets"
+requires-python=">=3.11"
+license={text="MIT"}
+[project.scripts]
+software-factory="software_factory.cli:main"
