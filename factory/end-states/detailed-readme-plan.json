@@ -1,0 +1,5 @@
+{"end_state_id":"detailed-readme","tickets":[
+{"id":"R1","title":"Research README best practices","depends_on":[],"allowed_paths":["factory/"],"acceptance":["dated brief with sources"],"risk":"low","phase":1},
+{"id":"R2","title":"PM design architect eval security briefs","depends_on":["R1"],"allowed_paths":["factory/"],"acceptance":["briefs cover audience structure accuracy security"],"risk":"low","phase":2},
+{"id":"R3","title":"Write detailed README","depends_on":["R2"],"allowed_paths":["README.md"],"acceptance":["all requested sections","beginner 5-minute quickstart"],"risk":"low","phase":3},
+{"id":"R4","title":"QA verify review scorecard merge","depends_on":["R3"],"allowed_paths":["README.md","factory/"],"acceptance":["links commands verified","verifier PASS","scorecard written"],"risk":"low","phase":4}]}
