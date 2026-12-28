@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "acceptance": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "allowed_paths": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "architecture_ref": {
+      "type": "string"
+    },
+    "baseline": {
+      "type": "object"
+    },
+    "budget": {
+      "properties": {
+        "max_files": {
+          "type": "integer"
+        },
+        "max_minutes": {
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "depends_on": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "end_state_id": {
+      "type": "string"
+    },
+    "forbidden": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "id": {
+      "type": "string"
+    },
+    "phase": {
+      "type": "integer"
+    },
+    "problem": {
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "stop_rule": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "problem",
+    "acceptance",
+    "allowed_paths",
+    "forbidden",
+    "budget",
+    "stop_rule",
+    "risk"
+  ],
+  "title": "FactoryTicket",
+  "type": "object"
+}
