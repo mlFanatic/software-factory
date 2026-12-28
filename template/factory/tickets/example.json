@@ -1,0 +1,26 @@
+{
+  "id": "example",
+  "title": "Add health endpoint",
+  "problem": "No liveness check",
+  "acceptance": [
+    "tests pass"
+  ],
+  "allowed_paths": [
+    "src/",
+    "tests/"
+  ],
+  "forbidden": [
+    "secrets",
+    "client data",
+    "prod credentials"
+  ],
+  "budget": {
+    "max_files": 5,
+    "max_minutes": 60
+  },
+  "stop_rule": "Stop only irreversible/external/spending/secret/end-state change",
+  "risk": "low",
+  "baseline": {
+    "preexisting_dirty": []
+  }
+}
